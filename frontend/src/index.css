@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap');
+
+:root {
+  --page-background: #f5eee4;
+  --surface-color: #fffaf3;
+  --surface-offset: #fffdf8;
+  --surface-muted: #f3e8da;
+  --border-color: #e4d7c8;
+  --heading-color: #3b2b1f;
+  --muted-color: #786758;
+  --primary-color: #a6633d;
+  --primary-hover: #915535;
+  --shadow-soft: 0 10px 24px rgba(59, 43, 31, 0.06);
+  --shadow-strong: 0 18px 40px rgba(59, 43, 31, 0.14);
+  --font-body: 'Inter', 'Source Sans 3', sans-serif;
+  --font-heading: 'Poppins', 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--page-background);
+  color: var(--heading-color);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
